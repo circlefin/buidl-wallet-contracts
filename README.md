@@ -39,7 +39,7 @@ We are using [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0
 
 ## Export Interface
 To export contract bytecode & ABI for programmable wallet:
-1. Execute `forge build src/msca/6900/v0.7 --force --extra-output-files abi evm`. Replace v0.7 with v0.8 if you want v0.8.
+1. Execute `forge build src/msca/6900/v0.7 --force --extra-output-files abi evm`.
 2. Execute `make abigen`
 3. Interface files will appear under `abigen` folder
 4. After changes are merged, release new repository tag
